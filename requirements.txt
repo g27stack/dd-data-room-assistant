@@ -1,0 +1,18 @@
+# Pins below are load-bearing for this hardware (2020 Intel Mac, no GPU/MPS,
+# Python 3.11 venv) — verified to install and import cleanly together.
+llama-cpp-python==0.3.34
+huggingface_hub==0.36.2
+pypdf==6.14.2
+
+# torch==2.2.2 is the last PyTorch release with Intel macOS (x86_64) wheels;
+# later versions have no mac x86_64 build at all.
+torch==2.2.2
+
+# transformers>=4.49 hard-requires torch>=2.4 at import time and disables the
+# torch backend otherwise; 4.46.3 is the newest release still compatible
+# with torch 2.2.2.
+transformers==4.46.3
+
+# torch 2.2.2 was built against the NumPy 1.x C ABI; numpy>=2 breaks it
+# (silent tensor-numpy interop failure, not just a warning).
+numpy<2
