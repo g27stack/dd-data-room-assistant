@@ -3,6 +3,7 @@
 llama-cpp-python==0.3.34
 huggingface_hub==0.36.2
 pypdf==6.14.2
+fpdf2==2.8.7
 
 # torch==2.2.2 is the last PyTorch release with Intel macOS (x86_64) wheels;
 # later versions have no mac x86_64 build at all.
